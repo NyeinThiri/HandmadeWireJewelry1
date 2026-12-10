@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Handmade Wire Jewelry | Sharing My Craft</title>
+<link rel="stylesheet" type="text/css" href="css/style.css" media="all" />
+<script src="js/main.js"></script>
+</head>
+<body onload="showWelcome()">
+
+	<!-- Centered Welcome Message -->
+	<div id="welcomePopup">
+		<div class="welcome-box">
+			<h2>Welcome, friend</h2>
+			<p>These pieces were shaped by my own hands,<br />
+			each one a quiet memory I want to share with you.</p>
+			<p>Thank you for stopping by.<br />
+			I hope something here brings you a little joy.</p>
+			<button type="button" onclick="closeWelcome()">Continue</button>
+		</div>
+	</div>
+
+	<div id="header">
+		<div>
+			<ul>
+				<li class="selected"><a href="index.html">Home</a></li>	
+				<li><a href="about.html">About</a></li>
+				<li><a href="video.html">Tutorials</a></li>
+				<li><a href="gallery.html">Gallery</a></li>
+				<li><a href="ebook.html">Notes</a></li>
+				<li><a href="contact.html">Contact</a></li>		
+			</ul>	
+			<div id="logo">
+				<a href="index.html" class="site-title">Handmade Wire Jewelry</a>
+			</div>	
+		</div>
+	</div>
+	<div id="body">
+		<p class="template-notice"><strong>★ ORIGINAL TEMPLATE LINK:</strong><br><a href="https://freewebsitetemplates.com/preview/knittingtemplate/index.html" target="_blank">https://freewebsitetemplates.com/preview/knittingtemplate/index.html</a><br>Click here to view the original template and compare.</p>
+
+		<div class="section">
+			<div>
+				<h1>These pieces were made by my own hands.<br />Each one holds a quiet memory I want to share with you.</h1>		
+				<ul>
+					<li>
+						<h3>Video Tutorials</h3>		
+						<a href="video.html"><img src="images/armcuff.jpg" alt="Wire jewelry making tutorial" /></a>
+						<span>
+							<a href="video.html">Watch Tutorials</a>
+						</span>	
+					</li>		
+					<li>
+						<h3>Gallery</h3>
+						<a href="gallery.html"><img src="images/rings.jpg" alt="Handmade wire jewelry collection" /></a>
+						<span>
+							<a href="gallery.html">View Gallery</a>
+						</span>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<!-- Interactive JavaScript feature - clearly visible -->
+		<div class="interactive-box">
+			<h2>Find a Piece That Speaks to You</h2>
+			<p>Tell me a little about what you like and I will suggest one of the pieces I made.</p>
+			<label for="visitorName">Your Name</label>
+			<input type="text" id="visitorName" placeholder="Enter your name" />
+			<label for="stylePref">Which style feels closest to you?</label>
+			<select id="stylePref">
+				<option value="">Choose a style...</option>
+				<option value="armcuff">Arm Cuff</option>
+				<option value="bracelet">Bracelet</option>
+				<option value="earrings">Earrings</option>
+				<option value="necklace">Necklace</option>
+				<option value="rings">Rings</option>
+			</select>
+			<button type="button" onclick="recommendJewelry()">Get Suggestion</button>
+			<button type="button" onclick="clearForm()" style="background:transparent;color:#5a6a7a;border:1px solid #a8b0b8;margin-left:8px;">Clear</button>
+			<div id="resultMessage"></div>
+		</div>
+
+		<div class="content">
+			<div>
+				<div class="aside">
+					<div>
+						<h2>A Little Note</h2>
+						<p>I make each piece slowly by hand. Wire, beads, and quiet time at my desk. These are not for sale — they are memories I want to keep and share through simple tutorials.
+						<span>Made with care</span></p>				
+					</div>
+					<div class="gallery">
+						<h2>Recent Pieces</h2>
+						<ul>
+							<li><a href="gallery.html"><img src="images/wearingnecklace.jpg" alt="Heart necklace worn" /></a></li>
+							<li><a href="gallery.html"><img src="images/wearingbracelet.jpg" alt="Bracelet worn" /></a></li>
+						</ul>
+						<a href="gallery.html">See full gallery</a>
+					</div>
+				</div>
+				<div class="article">
+					<h2>— Shared with Love —</h2>
+					<ul>
+						<li>
+							<h3>Why I make these</h3>
+							<p>Working with wire and beads has become a gentle habit. Each finished piece reminds me of the quiet hours spent shaping it. I share the process so the memory can live beyond my desk.
+							<span>Personal craft</span></p>
+						</li>		
+						<li>
+							<h3>Simple materials, careful hands</h3> 
+							<p>Silver-colored wire, soft beads in blue and purple, and a few pearls. Nothing complicated — just patience and the joy of watching something take shape.
+							<span>Materials</span></p>
+						</li>		
+						<li class="section">
+							<img src="images/wearingarmcuff.jpg" alt="Arm cuff worn" />
+							<div>
+								<h3>Made to be worn and remembered</h3>
+								<p>These pieces were never meant to sit in a box. They are for everyday moments, small celebrations, and the quiet pleasure of wearing something made by hand.
+								<span>Everyday beauty</span></p>
+							</div>
+						</li>
+					</ul>
+				</div>
+				<div class="aside">
+					<div>
+						<h3>Tutorial Topics</h3>
+						<ul>
+							<li><a href="video.html">Making the arm cuff</a></li>	
+							<li><a href="video.html">Wire bracelet steps</a></li>
+							<li><a href="video.html">Earring assembly</a></li>
+							<li><a href="video.html">Heart necklace</a></li>
+							<li><a href="video.html">Wire rings</a></li>				
+						</ul>
+						<a href="video.html">All tutorials</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="footer">
+		<div>
+			<h2>Pieces worn with care</h2>
+			<ul>
+				<li><a href="gallery.html"><img src="images/wearingearrings.jpg" alt="Earrings" /></a></li>
+				<li><a href="gallery.html"><img src="images/wearingbracelet.jpg" alt="Bracelet" /></a></li>
+				<li><a href="gallery.html"><img src="images/wearingnecklace.jpg" alt="Necklace" /></a></li>			
+			</ul>
+			<span class="paging"><a href="gallery.html" class="gallery">Gallery</a><a href="contact.html" class="share">Contact</a></span>
+		</div>
+		<div>
+			<h3>Stay connected</h3>	
+			<form>
+				<h3>Leave a note</h3>		
+				<input type="text" name="email" value="your email address" onblur="if(this.value==''){this.value=this.defaultValue;}" onfocus="if(this.value==this.defaultValue){this.value='';}" />	
+			</form>	
+		</div>
+		<p>&copy; 2026 Handmade Wire Jewelry - ID: 26224551 - Nyein Thiri Tun</p>
+	</div>
+</body>
+</html>
