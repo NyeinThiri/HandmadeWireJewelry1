@@ -1,0 +1,522 @@
+/* Handmade Wire Jewelry - Soft Elegant Theme
+   Warm ivory + soft rose-gold accents
+   Adapted from original freewebsitetemplates.com knitting template
+*/
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background: #f7f2ec;
+	font-family: Georgia, "Times New Roman", serif;
+	color: #3a342e;
+	line-height: 1.6;
+	min-width: 320px;
+}
+
+a {
+	color: #8b6b5a;
+	text-decoration: none;
+}
+
+a:hover {
+	color: #6b4b3a;
+	text-decoration: underline;
+}
+
+/* ========== CENTERED WELCOME POPUP ========== */
+#welcomePopup {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(50, 40, 35, 0.5);
+	z-index: 9999;
+}
+
+.welcome-box {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background: #fffdf9;
+	border: 1px solid #e0d5c8;
+	padding: 35px 40px;
+	text-align: center;
+	max-width: 420px;
+	width: 90%;
+	box-shadow: 0 10px 35px rgba(80, 60, 40, 0.12);
+}
+
+.welcome-box h2 {
+	font-family: Georgia, serif;
+	font-size: 24px;
+	color: #3a342e;
+	margin-bottom: 18px;
+	font-weight: normal;
+}
+
+.welcome-box p {
+	font-size: 15px;
+	color: #5a5048;
+	line-height: 1.7;
+	margin-bottom: 12px;
+}
+
+.welcome-box button {
+	background: #b08d6a;
+	color: #ffffff;
+	border: none;
+	padding: 10px 28px;
+	font-size: 14px;
+	letter-spacing: 0.5px;
+	cursor: pointer;
+	margin-top: 15px;
+}
+
+.welcome-box button:hover {
+	background: #96785a;
+}
+
+/* ========== HEADER ========== */
+#header {
+	background: #f0e9e0;
+	border-bottom: 1px solid #e0d5c8;
+	padding: 0 0 15px 0;
+}
+
+#header > div {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 0 15px;
+}
+
+#header ul {
+	list-style: none;
+	text-align: center;
+	padding: 15px 0 8px;
+}
+
+#header ul li {
+	display: inline-block;
+	margin: 0 12px;
+}
+
+#header ul li a {
+	color: #5a5048;
+	font-size: 14px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	padding: 4px 2px;
+	border-bottom: 2px solid transparent;
+}
+
+#header ul li a:hover,
+#header ul li.selected a {
+	color: #3a342e;
+	border-bottom-color: #b08d6a;
+}
+
+#header div#logo {
+	text-align: center;
+	padding: 12px 0 15px;
+}
+
+#header div#logo a.site-title {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 26px;
+	color: #3a342e;
+	letter-spacing: 2px;
+	text-decoration: none;
+	border-bottom: none;
+	display: inline-block;
+	padding: 4px 0;
+}
+
+#header div#logo a.site-title:hover {
+	color: #5a4435;
+	text-decoration: none;
+}
+
+/* ========== BODY ========== */
+#body {
+	background: #fffdf9;
+	max-width: 1000px;
+	margin: 20px auto;
+	padding: 25px 20px 50px;
+	border: 1px solid #e8dfd4;
+	min-height: 50vh;
+}
+
+#body h1 {
+	font-family: Georgia, serif;
+	color: #3a342e;
+	font-size: 26px;
+	font-weight: normal;
+	text-align: center;
+	margin-bottom: 25px;
+	line-height: 1.4;
+	padding: 0 10px;
+}
+
+#body h2 {
+	font-family: Georgia, serif;
+	color: #4a4038;
+	font-size: 20px;
+	font-weight: normal;
+	margin-bottom: 12px;
+}
+
+#body h3 {
+	font-size: 16px;
+	color: #4a4038;
+	margin-bottom: 6px;
+}
+
+/* Template notice - very visible for marking */
+.template-notice {
+	background: #fff8e8;
+	border: 2px solid #b08d6a;
+	padding: 14px 18px;
+	margin-bottom: 25px;
+	text-align: center;
+	font-size: 14px;
+	color: #3a342e;
+	line-height: 1.6;
+}
+
+.template-notice a {
+	color: #8b6b5a;
+	font-weight: bold;
+	text-decoration: underline;
+	font-size: 15px;
+}
+
+/* Section with two feature boxes */
+.section {
+	margin-bottom: 30px;
+}
+
+.section > div {
+	text-align: center;
+}
+
+.section ul {
+	list-style: none;
+	display: table;
+	width: 100%;
+	margin: 20px 0;
+}
+
+.section ul li {
+	display: table-cell;
+	width: 50%;
+	padding: 0 15px;
+	vertical-align: top;
+	text-align: center;
+}
+
+.section ul li img {
+	max-width: 100%;
+	height: auto;
+	border: 1px solid #e0d5c8;
+	margin-bottom: 10px;
+}
+
+.section ul li span a {
+	display: inline-block;
+	background: #b08d6a;
+	color: #ffffff;
+	padding: 8px 22px;
+	margin: 5px 4px;
+	font-size: 13px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	border: none;
+}
+
+.section ul li span a:hover {
+	background: #96785a;
+	text-decoration: none;
+	color: #fff;
+}
+
+/* Interactive box */
+.interactive-box {
+	background: #f9f4ee;
+	border: 2px solid #e0d5c8;
+	padding: 25px 20px;
+	margin: 30px 0;
+	text-align: center;
+}
+
+.interactive-box h2 {
+	margin-bottom: 8px;
+	color: #3a342e;
+}
+
+.interactive-box p {
+	margin-bottom: 18px;
+	color: #5a5048;
+	font-size: 14px;
+}
+
+.interactive-box label {
+	display: block;
+	margin: 10px 0 4px;
+	font-size: 13px;
+	color: #5a5048;
+}
+
+.interactive-box input[type="text"],
+.interactive-box select {
+	width: 260px;
+	max-width: 90%;
+	padding: 8px 10px;
+	border: 1px solid #d8cfc4;
+	background: #ffffff;
+	font-size: 14px;
+	margin-bottom: 8px;
+}
+
+.interactive-box button {
+	background: #b08d6a;
+	color: #ffffff;
+	border: none;
+	padding: 9px 20px;
+	font-size: 13px;
+	letter-spacing: 0.5px;
+	cursor: pointer;
+	margin-top: 10px;
+}
+
+.interactive-box button:hover {
+	background: #96785a;
+}
+
+#resultMessage {
+	display: none;
+	margin-top: 15px;
+	padding: 12px;
+	background: #f5efe8;
+	border: 1px solid #e0d5c8;
+	color: #3a342e;
+	font-size: 14px;
+}
+
+/* Content area */
+.content {
+	margin-top: 20px;
+}
+
+.content > div {
+	overflow: hidden;
+}
+
+.content .aside {
+	width: 28%;
+	float: left;
+	padding: 0 10px;
+}
+
+.content .article {
+	width: 44%;
+	float: left;
+	padding: 0 15px;
+}
+
+.content .aside h2,
+.content .aside h3 {
+	font-size: 15px;
+	border-bottom: 1px solid #e0d5c8;
+	padding-bottom: 6px;
+	margin-bottom: 10px;
+}
+
+.content .aside p {
+	font-size: 13px;
+	color: #5a5048;
+	margin-bottom: 12px;
+}
+
+.content .aside p span {
+	display: block;
+	font-size: 11px;
+	color: #9a8a7a;
+	margin-top: 4px;
+}
+
+.content .aside ul {
+	list-style: none;
+	margin-bottom: 10px;
+}
+
+.content .aside ul li {
+	margin-bottom: 6px;
+	font-size: 13px;
+}
+
+.content .aside a {
+	font-size: 12px;
+	color: #8b6b5a;
+}
+
+.content .gallery ul {
+	list-style: none;
+}
+
+.content .gallery ul li {
+	margin-bottom: 8px;
+}
+
+.content .gallery ul li img {
+	max-width: 100%;
+	border: 1px solid #e0d5c8;
+}
+
+.content .article h2 {
+	text-align: center;
+	margin-bottom: 18px;
+	font-size: 18px;
+	color: #5a5048;
+}
+
+.content .article ul {
+	list-style: none;
+}
+
+.content .article ul li {
+	margin-bottom: 18px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #f0e9e0;
+}
+
+.content .article ul li h3 {
+	margin-bottom: 6px;
+}
+
+.content .article ul li p {
+	font-size: 13px;
+	color: #5a5048;
+}
+
+.content .article ul li p span {
+	display: block;
+	font-size: 11px;
+	color: #9a8a7a;
+	margin-top: 4px;
+}
+
+.content .article ul li.section {
+	overflow: hidden;
+}
+
+.content .article ul li.section img {
+	float: left;
+	width: 100px;
+	margin-right: 12px;
+	border: 1px solid #e0d5c8;
+}
+
+/* ========== FOOTER ========== */
+#footer {
+	background: #f0e9e0;
+	border-top: 1px solid #e0d5c8;
+	padding: 25px 0 15px;
+	text-align: center;
+	max-width: 1000px;
+	margin: 0 auto 20px;
+}
+
+#footer > div {
+	padding: 0 15px;
+	margin-bottom: 15px;
+}
+
+#footer h2 {
+	font-size: 16px;
+	color: #4a4038;
+	margin-bottom: 12px;
+	font-weight: normal;
+}
+
+#footer h3 {
+	font-size: 14px;
+	color: #5a5048;
+	margin-bottom: 8px;
+}
+
+#footer ul {
+	list-style: none;
+	margin-bottom: 10px;
+}
+
+#footer ul li {
+	display: inline-block;
+	margin: 0 6px;
+}
+
+#footer ul li img {
+	width: 80px;
+	height: 60px;
+	object-fit: cover;
+	border: 1px solid #d8cfc4;
+}
+
+#footer .paging a {
+	display: inline-block;
+	background: #b08d6a;
+	color: #fff;
+	padding: 6px 14px;
+	margin: 0 4px;
+	font-size: 12px;
+}
+
+#footer form input {
+	padding: 6px 10px;
+	border: 1px solid #d8cfc4;
+	width: 200px;
+	font-size: 13px;
+}
+
+#footer .connect ul li a {
+	font-size: 12px;
+	color: #8b6b5a;
+	margin: 0 8px;
+}
+
+#footer p {
+	font-size: 12px;
+	color: #8a7a6a;
+	margin-top: 15px;
+	padding-top: 10px;
+	border-top: 1px solid #e0d5c8;
+}
+
+/* Clear floats */
+.content:after,
+.content > div:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+/* Simple responsive */
+@media (max-width: 700px) {
+	.content .aside,
+	.content .article {
+		width: 100%;
+		float: none;
+		padding: 10px 0;
+	}
+	.section ul li {
+		display: block;
+		width: 100%;
+		margin-bottom: 20px;
+	}
+}
